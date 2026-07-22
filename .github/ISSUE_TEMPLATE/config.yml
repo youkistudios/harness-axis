@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/youkistudios/harness-axis/security/advisories/new
+    about: Report security issues privately; never include secrets in a public issue.
+  - name: Product discussion
+    url: https://github.com/youkistudios/harness-axis/discussions
+    about: Discuss product architecture, use cases, and design questions.

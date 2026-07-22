@@ -1,0 +1,24 @@
+name: Challenge a product claim
+description: Identify a claim that exceeds its evidence or needs a counterexample
+title: "[Claim]: "
+labels: [evidence, specification]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim being challenged
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: Counterexample or missing evidence
+      description: Use synthetic or public material only.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed narrower wording or acceptance test
+    validations:
+      required: true

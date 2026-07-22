@@ -1,0 +1,25 @@
+name: Repository integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate public foundation
+        run: python3 scripts/validate_repo.py
+      - name: Verify deterministic manifest
+        run: python3 scripts/generate_manifest.py --check
+      - name: Reject secrets and private paths
+        run: |
+          ! grep -RIE --exclude-dir=.git --exclude='*.yml' --exclude='validate_repo.py' '(gho_|github_pat_|/Users/[^/]+/|BEGIN (RSA|OPENSSH|EC) PRIVATE KEY)' .
+      - name: Check clean tree
+        run: git diff --exit-code

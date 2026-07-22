@@ -1,0 +1,30 @@
+name: Module or platform-profile request
+description: Propose a bounded extension to Harness Axis
+title: "[Request]: "
+labels: [enhancement, specification]
+body:
+  - type: input
+    id: job
+    attributes:
+      label: User job
+      description: What must a user be able to determine or verify?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required observations and unknown boundaries
+    validations:
+      required: true
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Explicit non-goals
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Binary acceptance evidence
+    validations:
+      required: true

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Harness Axis",
+  "components": [
+    {
+      "id": "public-foundation",
+      "path_globs": ["README.md", "assets/**", "site/**", "docs/**", "*.md", "NOTICE", "CITATION.cff"],
+      "owner": "Youki Studios",
+      "authors": ["Youki Studios", "AI-assisted drafting under owner direction"],
+      "implementation_origin": "Newly authored for Harness Axis from ratified behavioral requirements",
+      "requirements_sources": ["Harness Axis product architecture and native evidence-engine specification"],
+      "third_party_dependencies": [],
+      "imported_source_bytes": false,
+      "imported_git_history": false,
+      "source_exposure_notes": "Specification work was informed by prior research. No formal clean-room claim is made.",
+      "license_authority": "Youki Studios",
+      "reviewer": "pending independent review"
+    },
+    {
+      "id": "repository-validation",
+      "path_globs": ["scripts/**", ".github/**"],
+      "owner": "Youki Studios",
+      "authors": ["Youki Studios", "AI-assisted drafting under owner direction"],
+      "implementation_origin": "Newly authored repository automation",
+      "requirements_sources": ["Harness Axis publication and provenance gates"],
+      "third_party_dependencies": ["GitHub Actions maintained by GitHub"],
+      "imported_source_bytes": false,
+      "imported_git_history": false,
+      "source_exposure_notes": "No imported implementation used.",
+      "license_authority": "Youki Studios",
+      "reviewer": "pending independent review"
+    }
+  ]
+}
