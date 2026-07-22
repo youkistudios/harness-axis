@@ -19,7 +19,7 @@ All notable public changes are recorded here.
 - Product thesis, technical architecture, and evidence-gated roadmap.
 - Public website and original SVG header artwork.
 - Provenance ledger, threat model, security policy, contribution policy, and conduct policy.
-- Repository validation and GitHub Pages workflows.
+- Dependency-free repository validation, staged CI definitions, and active branch-deployed GitHub Pages.
 
 ### Status
 
