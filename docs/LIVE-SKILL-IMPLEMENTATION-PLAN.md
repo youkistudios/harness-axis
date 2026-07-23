@@ -1,6 +1,6 @@
 # Harness Axis — Live Skill Implementation Plan
 
-**Status:** executed as `0.1.0-alpha.1`; Claude live witness remains pending authentication  
+**Status:** executed and dual-client witnessed as `0.1.0-alpha.2`
 **Date:** 2026-07-23  
 **Workspace:** `~/Desktop/AI HUB/` only  
 **Primary repository:** `~/Desktop/AI HUB/harness-axis`  
@@ -8,7 +8,7 @@
 
 ## 1. Corrected starting point
 
-Harness Axis began this phase as a public specification shell. The executable alpha described by this plan is now implemented; remaining gates are recorded below.
+Harness Axis began this phase as a public specification shell. The executable alpha described by this plan is implemented and witnessed in Claude Code and Codex; later maturity gates remain recorded below.
 
 The private `harness-observatory` incubator already contains:
 

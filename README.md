@@ -134,6 +134,8 @@ See the committed [synthetic run](examples/synthetic-run/HARNESS-AXIS.html) and 
 | Offline Harness Atlas | ✅ Alpha |
 | Harness Forge plan-only boundary | ✅ Alpha; mutation unavailable |
 | Synthetic end-to-end example | ✅ Verified |
+| Claude Code + Codex live skill journeys | ✅ All three skills witnessed in both clients |
+| GitHub Actions | ✅ Full live-skill suite active |
 | Runtime activation evidence | ⏳ Not claimed |
 | Broad production readiness | ⏳ Not claimed |
 
