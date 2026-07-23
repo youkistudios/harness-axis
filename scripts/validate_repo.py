@@ -12,8 +12,11 @@ ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
     "README.md", "LICENSE", "NOTICE", "SECURITY.md", "CONTRIBUTING.md",
     "CODE_OF_CONDUCT.md", "CITATION.cff", "CHANGELOG.md", "PROVENANCE.md",
-    "THREAT-MODEL.md", "SUPPORT.md", "site/index.html", "site/styles.css",
+    "THREAT-MODEL.md", "SUPPORT.md", "docs/index.html", "docs/styles.css",
     "assets/harness-axis-header.svg", "provenance/COMPONENTS.json",
+    "provenance/IMPLEMENTATION-SOURCES.json", "pyproject.toml", "VERSION",
+    "src/harness_axis/core.py", "skills/harness-score/SKILL.md",
+    "skills/harness-atlas/SKILL.md", "skills/harness-forge/SKILL.md", "tests/run.sh",
 ]
 MARKDOWN_LINK = re.compile(r"(?<!!)\[[^]]+\]\(([^)]+)\)")
 HTML_REF = re.compile(r"(?:href|src)=[\"']([^\"']+)[\"']")
@@ -43,7 +46,7 @@ try:
 except (OSError, json.JSONDecodeError) as exc:
     fail(f"invalid provenance ledger: {exc}")
 
-for svg in [ROOT / "assets/harness-axis-header.svg", ROOT / "site/assets/favicon.svg"]:
+for svg in [ROOT / "assets/harness-axis-header.svg", ROOT / "docs/assets/favicon.svg"]:
     try:
         ET.parse(svg)
     except (OSError, ET.ParseError) as exc:
@@ -64,7 +67,7 @@ for md in ROOT.rglob("*.md"):
         if not candidate.exists():
             fail(f"broken local link: {md.relative_to(ROOT)} -> {target}")
 
-site_index = ROOT / "site/index.html"
+site_index = ROOT / "docs/index.html"
 if site_index.exists():
     for target in HTML_REF.findall(site_index.read_text(errors="replace")):
         target = target.split("#", 1)[0]
@@ -76,7 +79,7 @@ if site_index.exists():
             fail(f"broken site reference: {target}")
 
 readme = (ROOT / "README.md").read_text(errors="replace") if (ROOT / "README.md").exists() else ""
-for required_phrase in ("Harness Score", "Harness Atlas", "Harness Forge", "Harness Foundation", "Harness Trace", "Harness Wires", "specification pre-alpha"):
+for required_phrase in ("Harness Score", "Harness Atlas", "Harness Forge", "Harness Foundation", "Harness Trace", "Harness Wires", "executable alpha"):
     if required_phrase not in readme:
         fail(f"README missing status/product phrase: {required_phrase}")
 

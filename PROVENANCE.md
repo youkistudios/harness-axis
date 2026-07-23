@@ -8,7 +8,7 @@ The project does **not** currently claim formal clean-room implementation. Some 
 
 ## Component ledger
 
-The machine-readable ledger is maintained at [`provenance/COMPONENTS.json`](provenance/COMPONENTS.json). Every implementation component admitted after the documentation foundation must record:
+The public component ledger is maintained at [`provenance/COMPONENTS.json`](provenance/COMPONENTS.json). The executable alpha's source-disposition receipt is [`provenance/IMPLEMENTATION-SOURCES.json`](provenance/IMPLEMENTATION-SOURCES.json). It records the newly authored engine and skills, the local Observatory incubator's requirements-only role, and the explicit exclusion of the publication-blocked cleaner import. Every implementation component must record:
 
 - path ownership;
 - authorship;
@@ -25,7 +25,7 @@ Historical combined repositories, imported branches, private vault evidence, and
 
 ## Verification
 
-The dependency-free local validator checks the component ledger, required public files, local documentation links, and product/status language. Reviewed GitHub Actions definitions are staged under `automation/workflows/`; they move to `.github/workflows/` after the repository OAuth credential receives GitHub’s required `workflow` scope. Until then, do not describe CI as active. Future release gates add source-similarity review, dependency inventory, secret scanning, and independently witnessed artifact reproduction.
+The dependency-free local validator checks both ledgers, executable/skill surfaces, required public files, local documentation links, and product/status language. Reviewed GitHub Actions definitions are staged under `automation/workflows/`; they move to `.github/workflows/` after the repository OAuth credential receives GitHub’s required `workflow` scope. Until then, do not describe CI as active. Future release gates add source-similarity review, dependency inventory, secret scanning, and independently witnessed artifact reproduction.
 
 ## Reporting a concern
 

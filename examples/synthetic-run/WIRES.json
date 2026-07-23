@@ -1,0 +1,47 @@
+{
+  "edges": [
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "AGENTS.md",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "CLAUDE.md",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "CLAUDE.md",
+      "target": "docs/source.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": false,
+      "source": "CLAUDE.md",
+      "target": "hooks/removed-hook.sh",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "change.json",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": ".claude/skills/example/SKILL.md",
+      "target": "docs/source.md",
+      "type": "reference"
+    }
+  ],
+  "external_inbound": "UNKNOWN"
+}

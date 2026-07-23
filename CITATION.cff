@@ -8,9 +8,9 @@ authors:
 repository-code: "https://github.com/youkistudios/harness-axis"
 url: "https://youkistudios.github.io/harness-axis/"
 license: Apache-2.0
-version: 0.0.1
-Date-released: 2026-07-22
-abstract: "An evidence-backed engineering suite and public specification for scoring, understanding, and safely evolving knowledge-system harnesses."
+version: 0.1.0-alpha.1
+Date-released: 2026-07-23
+abstract: "An executable, evidence-backed engineering suite for read-only scoring, understanding, and plan-only evolution of knowledge-system harnesses."
 keywords:
   - ai-harness
   - knowledge-systems

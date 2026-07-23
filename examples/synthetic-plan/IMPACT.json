@@ -1,0 +1,31 @@
+{
+  "authority": "ANALYSIS_ONLY",
+  "baseline_snapshot_id": "389f5399a7f47bfb5769ab9acf955ae333a4a5d8c3f2253c8131ece11d3b01a6",
+  "changed_paths": [
+    ".claude/skills/example/SKILL.md"
+  ],
+  "direct_dependents": [
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "AGENTS.md",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "CLAUDE.md",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    },
+    {
+      "evidence": "static-text",
+      "exists": true,
+      "source": "change.json",
+      "target": ".claude/skills/example/SKILL.md",
+      "type": "reference"
+    }
+  ],
+  "external_inbound": "UNKNOWN"
+}

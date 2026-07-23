@@ -41,4 +41,4 @@ A materially false completeness claim is a security and trust incident. Unknown,
 
 ## Current boundary
 
-This repository is presently a documentation/specification pre-alpha. Engine controls described here are requirements until tests and release receipts demonstrate their implementation.
+This repository now contains an executable read-only alpha. Target/output separation, non-followed symlinks, bounded reads, target before/after snapshot equality, static evidence caps, escaped offline reports, baseline-bound Forge plans, and manifest verification are exercised by the local suite. Runtime activation evidence, hostile-input breadth, live mutation, and broad production readiness remain unproven and unclaimed.

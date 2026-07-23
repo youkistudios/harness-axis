@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": "AGENTS.md",
+      "sha256": "88c1521a5e327589987e3fa015368d00595646c65757a158d8159b58b8a9f56f",
+      "size": 173,
+      "text_inspected": true,
+      "zone": "control"
+    },
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": "CLAUDE.md",
+      "sha256": "26b073132f93f9c3c8206d47772a9a228f926f68084ea1141ee59416d3f42288",
+      "size": 232,
+      "text_inspected": true,
+      "zone": "control"
+    },
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": "change.json",
+      "sha256": "2924adea9e7e5e1ec7ab67f0ef962e31b63b1c3e3e0ae1cbc36d4a6d34f3eea3",
+      "size": 94,
+      "text_inspected": true,
+      "zone": "corpus"
+    },
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": ".claude/skills/example/SKILL.md",
+      "sha256": "1e2c2ea3461382e7da5d552a44f4d8007dc0b314f0a356d5ac84b62aa028597e",
+      "size": 120,
+      "text_inspected": true,
+      "zone": "control"
+    },
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": "docs/source.md",
+      "sha256": "24874995e31072bf20ba755051aa0dc0cc9489f7f7c338fe8d86fe33bb9b3f1b",
+      "size": 107,
+      "text_inspected": true,
+      "zone": "corpus"
+    },
+    {
+      "hash_mode": "content",
+      "kind": "file",
+      "path": "generated/source-copy.md",
+      "sha256": "24874995e31072bf20ba755051aa0dc0cc9489f7f7c338fe8d86fe33bb9b3f1b",
+      "size": 107,
+      "text_inspected": true,
+      "zone": "generated"
+    }
+  ],
+  "snapshot_id": "389f5399a7f47bfb5769ab9acf955ae333a4a5d8c3f2253c8131ece11d3b01a6"
+}

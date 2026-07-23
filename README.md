@@ -15,14 +15,14 @@
 </p>
 
 <p align="center">
-  <img alt="Status: specification pre-alpha" src="https://img.shields.io/badge/status-specification%20pre--alpha-7c5cff">
+  <img alt="Status: executable alpha" src="https://img.shields.io/badge/status-executable%20alpha-7c5cff">
   <img alt="Evidence first" src="https://img.shields.io/badge/doctrine-evidence%20first-35d6ff">
   <img alt="Target behavior: read only" src="https://img.shields.io/badge/target-read%20only-63f5b5">
   <a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-aeb9d6"></a>
 </p>
 
 > [!IMPORTANT]
-> Harness Axis is currently a **public specification and repository foundation**. The architecture is ratified; the production engine is not yet released. Current documents describe intended behavior and acceptance gates, not unsupported implementation claims.
+> Harness Axis is now an **executable read-only alpha**. It can review a local target, emit coverage/topology/observations/static wires, calculate an evidence-capped static baseline, render an offline Atlas, verify the run, and create a Forge plan that cannot mutate. Static evidence does not prove runtime activation or production readiness.
 
 ## ⚡ The problem
 
@@ -48,7 +48,13 @@ Harness Score → Harness Atlas → Harness Forge → Harness Score
       baseline       understand       improve          verify
 ```
 
-The visible journey is powered by three supporting engines:
+Three installable Agent Skills expose the visible journey:
+
+- `harness-score` — review, baseline, report, and verify;
+- `harness-atlas` — render or explain a frozen run;
+- `harness-forge` — baseline-bound impact planning with mutation disabled.
+
+The skills share one dependency-free Python engine. The visible journey is powered by three internal modules:
 
 ```text
 Harness Foundation → Harness Trace → Harness Wires
@@ -92,20 +98,46 @@ Turn harness improvement into a measurable loop rather than periodic cleanup or 
 6. **Forge behind gates.** Rehearsal, approval, rollback, and verification precede mutation.
 7. **Rescore the result.** Improvement is only claimed when matched evidence supports it.
 
+## 🚀 Quick start
+
+Requirements: Python 3.10+ on macOS or Linux.
+
+```bash
+git clone https://github.com/youkistudios/harness-axis
+cd harness-axis
+./install.sh
+
+harness review fixtures/synthetic-small --output /tmp/harness-axis-run
+harness verify /tmp/harness-axis-run
+open /tmp/harness-axis-run/HARNESS-AXIS.html
+```
+
+Forge remains plan-only:
+
+```bash
+harness forge-plan /tmp/harness-axis-run \
+  --target fixtures/synthetic-small \
+  --change fixtures/synthetic-small/change.json \
+  --output /tmp/harness-axis-plan
+```
+
+See the committed [synthetic run](examples/synthetic-run/HARNESS-AXIS.html) and [plan sidecars](examples/synthetic-plan/).
+
 ## 🧪 Current status
 
 | Area | Status |
 |---|---|
-| Brand and product boundaries | ✅ Ratified |
-| Public workflow | ✅ Ratified |
-| Evidence-engine thesis | ✅ Complete |
-| Product and architecture specification | ✅ Complete |
-| Repository and public site foundation | ✅ Active |
-| Production implementation | 🚧 Planned |
-| Independent security review | ⏳ Required before engine alpha |
-| Evidence-backed engine release | ⏳ Not yet released |
+| Three Agent Skills | ✅ Implemented |
+| Dependency-free CLI | ✅ Implemented |
+| Read-only review and immutable run | ✅ Tested |
+| Static Wires and evidence-capped Score | ✅ Alpha |
+| Offline Harness Atlas | ✅ Alpha |
+| Harness Forge plan-only boundary | ✅ Alpha; mutation unavailable |
+| Synthetic end-to-end example | ✅ Verified |
+| Runtime activation evidence | ⏳ Not claimed |
+| Broad production readiness | ⏳ Not claimed |
 
-See the [roadmap](docs/ROADMAP.md) for binary release gates.
+See the [live skill implementation plan](docs/LIVE-SKILL-IMPLEMENTATION-PLAN.md) and [roadmap](docs/ROADMAP.md).
 
 ## 🛡️ Trust before theater
 
@@ -115,7 +147,7 @@ Read [THREAT-MODEL.md](THREAT-MODEL.md), [PROVENANCE.md](PROVENANCE.md), and [SE
 
 ## 🤝 Contributing
 
-The most valuable early contributions are specification challenges, adversarial fixtures, schema review, accessibility feedback, and platform-profile requirements. See [CONTRIBUTING.md](CONTRIBUTING.md).
+The most valuable early contributions are adversarial fixtures, detector false-positive reports, schema review, accessibility feedback, and clean-install witnesses. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 📜 License
 
