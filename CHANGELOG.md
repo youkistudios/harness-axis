@@ -4,8 +4,14 @@ All notable public changes are recorded here.
 
 ## [Unreleased]
 
-- Complete the pending Claude Code live skill witness; Codex has passed all three.
 - Broader adversarial fixtures and detector precision work.
+
+## [0.1.0-alpha.2] — 2026-07-23
+
+- Complete live Harness Score, Atlas, and plan-only Forge journeys in Claude Code and Codex.
+- Record matching target identity, immutable artifact verification, and unchanged target/run evidence for both clients.
+- Activate GitHub Actions now that the repository credential has `workflow` scope.
+- Run the full 23-test live-skill suite in CI rather than validating documentation alone.
 
 ## [0.1.0-alpha.1] — 2026-07-23
 

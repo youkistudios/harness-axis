@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate public foundation
-        run: python3 scripts/validate_repo.py
+      - name: Run live-skill suite
+        run: ./tests/run.sh
       - name: Verify deterministic manifest
         run: python3 scripts/generate_manifest.py --check
       - name: Reject secrets and private paths

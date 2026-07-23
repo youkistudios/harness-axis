@@ -25,7 +25,7 @@ Historical combined repositories, imported branches, private vault evidence, and
 
 ## Verification
 
-The dependency-free local validator checks both ledgers, executable/skill surfaces, required public files, local documentation links, and product/status language. Reviewed GitHub Actions definitions are staged under `automation/workflows/`; they move to `.github/workflows/` after the repository OAuth credential receives GitHub’s required `workflow` scope. Until then, do not describe CI as active. Future release gates add source-similarity review, dependency inventory, secret scanning, and independently witnessed artifact reproduction.
+The dependency-free local validator checks both ledgers, executable/skill surfaces, required public files, local documentation links, and product/status language. GitHub Actions are active under `.github/workflows/` after explicit authorization of the required `workflow` scope. CI runs the complete live-skill suite, deterministic manifest check, secret/private-path scan, and clean-tree check. Future release gates add source-similarity review, broader dependency inventory, and independently witnessed cross-platform reproduction.
 
 ## Reporting a concern
 

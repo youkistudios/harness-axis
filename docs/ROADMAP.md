@@ -18,8 +18,8 @@ Harness Axis uses evidence gates rather than percentage-complete theater.
 - [x] Unit, clean-install, target-immutability, verification, and deterministic archive tests.
 - [x] One canonical `docs/` website source; duplicate `site/` removed.
 - [x] Live Score, Atlas, and Forge Agent Skill journeys in Codex.
-- [ ] Live Agent Skill journeys in Claude Code (blocked by local authentication, not counted as passed).
-- [ ] Public prerelease and website witness.
+- [x] Live Score, Atlas, and Forge Agent Skill journeys in Claude Code.
+- [x] Public prerelease and website witness.
 
 **Alpha release gate:** clean clone → install → review fixture → Atlas → Forge plan → verify passes mechanically, with at least one witnessed client and every unwitnessed adapter labeled. Both clients remain required before the broader dual-client support claim graduates from alpha.
 
