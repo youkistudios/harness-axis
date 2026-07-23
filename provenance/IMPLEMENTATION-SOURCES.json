@@ -1,0 +1,38 @@
+{
+  "schema": "harness-axis-implementation-sources-v1",
+  "components": [
+    {
+      "id": "harness-axis-alpha-engine",
+      "path": "src/harness_axis",
+      "origin": "newly-authored-in-repository",
+      "owner": "Youki Studios",
+      "license": "Apache-2.0",
+      "source_transfer": "none"
+    },
+    {
+      "id": "three-agent-skills",
+      "path": "skills",
+      "origin": "newly-authored-in-repository",
+      "owner": "Youki Studios",
+      "license": "Apache-2.0",
+      "source_transfer": "none"
+    },
+    {
+      "id": "harness-observatory-incubator",
+      "origin": "local requirements and behavioral evidence",
+      "commits_reviewed": [
+        "0c759aff0e68e9d630177294e46314ff8e2e332d",
+        "445ab69c79cd4804d014d2341d74ded3fc5083f4"
+      ],
+      "use": "requirements, test shapes, and architecture comparison only",
+      "source_transfer": "none"
+    },
+    {
+      "id": "clean-my-ai-harness-import",
+      "origin": "publication-blocked local incubator component",
+      "use": "excluded from Harness Axis implementation",
+      "source_transfer": "prohibited",
+      "reason": "redistribution authority was not documented"
+    }
+  ]
+}

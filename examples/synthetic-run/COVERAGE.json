@@ -1,0 +1,19 @@
+{
+  "binary_content_read": false,
+  "bytes_inspected_as_text": 833,
+  "content_skipped": [],
+  "excluded_directories": [],
+  "files_discovered": 6,
+  "files_observed": 6,
+  "inaccessible": [],
+  "limit_reached": false,
+  "max_bytes": 25000000,
+  "max_files": 5000,
+  "status": "COMPLETE",
+  "symlinks_not_followed": [],
+  "zones": {
+    "control": 3,
+    "corpus": 2,
+    "generated": 1
+  }
+}

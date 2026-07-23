@@ -1,0 +1,4 @@
+{
+  "summary": "Relocate the example skill",
+  "paths": [".claude/skills/example/SKILL.md"]
+}

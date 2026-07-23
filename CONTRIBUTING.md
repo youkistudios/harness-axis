@@ -1,6 +1,6 @@
 # Contributing to Harness Axis
 
-Harness Axis is in specification pre-alpha. Early contributions should make its claims more precise, testable, accessible, or difficult to game.
+Harness Axis is an executable read-only alpha. Early contributions should make its detectors, evidence boundaries, skills, reports, and claims more precise, testable, accessible, or difficult to game.
 
 ## Valuable contributions now
 
@@ -17,7 +17,7 @@ Harness Axis is in specification pre-alpha. Early contributions should make its 
 1. Open an issue describing the problem and acceptance evidence.
 2. Fork the repository and create a focused branch.
 3. Keep examples synthetic and free of secrets or client identifiers.
-4. Run `python3 scripts/validate_repo.py`.
+4. Run `./tests/run.sh`.
 5. Submit a pull request explaining the claim changed and how it was verified.
 
 ## Required discipline

@@ -1,0 +1,11 @@
+{
+  "evidence_cap": 40,
+  "explanation": "Static presence and textual references cannot prove activation, success, safety, or runtime health. The score is capped at 40.",
+  "maturity_band": null,
+  "mode": "STATIC_ONLY_NOT_PROTOCOL_COMPLIANT",
+  "ranking_eligible": false,
+  "raw_signal": 78,
+  "score": 40,
+  "snapshot_id": "389f5399a7f47bfb5769ab9acf955ae333a4a5d8c3f2253c8131ece11d3b01a6",
+  "standard": "HARNESS-100-STATIC-ALPHA"
+}

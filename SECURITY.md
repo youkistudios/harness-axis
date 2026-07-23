@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Harness Axis has not yet released an executable engine. The current specification pre-alpha receives documentation, provenance, website, and repository-security fixes on `main`.
+Harness Axis `0.1.x` is an executable read-only alpha. The current line receives engine, skill, installer, evidence-integrity, documentation, and repository-security fixes on `main`. It is not production-certified and live mutation is not supported.
 
 ## Private reporting
 

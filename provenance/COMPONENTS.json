@@ -3,8 +3,8 @@
   "project": "Harness Axis",
   "components": [
     {
-      "id": "public-foundation",
-      "path_globs": ["README.md", "assets/**", "site/**", "docs/**", "*.md", "NOTICE", "CITATION.cff"],
+      "id": "public-product-surface",
+      "path_globs": ["README.md", "assets/**", "docs/**", "*.md", "NOTICE", "CITATION.cff"],
       "owner": "Youki Studios",
       "authors": ["Youki Studios", "AI-assisted drafting under owner direction"],
       "implementation_origin": "Newly authored for Harness Axis from ratified behavioral requirements",
@@ -12,23 +12,37 @@
       "third_party_dependencies": [],
       "imported_source_bytes": false,
       "imported_git_history": false,
-      "source_exposure_notes": "Specification work was informed by prior research. No formal clean-room claim is made.",
+      "source_exposure_notes": "Specification and implementation planning were informed by prior local research. No formal clean-room claim is made.",
       "license_authority": "Youki Studios",
       "reviewer": "pending independent review"
     },
     {
+      "id": "alpha-engine-and-skills",
+      "path_globs": ["src/**", "skills/**", "schemas/**", "fixtures/**", "examples/**", "pyproject.toml", "VERSION", "install.sh"],
+      "owner": "Youki Studios",
+      "authors": ["Youki Studios", "AI-assisted implementation under owner direction"],
+      "implementation_origin": "Newly authored in Harness Axis; no incubator source bytes transferred",
+      "requirements_sources": ["Harness Axis live skill plan", "Harness Observatory behavior and test evidence"],
+      "third_party_dependencies": [],
+      "imported_source_bytes": false,
+      "imported_git_history": false,
+      "source_exposure_notes": "The publication-blocked Clean My AI Harness import was explicitly excluded. See IMPLEMENTATION-SOURCES.json.",
+      "license_authority": "Youki Studios",
+      "reviewer": "local test suite; independent review pending"
+    },
+    {
       "id": "repository-validation",
-      "path_globs": ["scripts/**", ".github/**"],
+      "path_globs": ["scripts/**", "tests/**", ".github/**", "automation/**"],
       "owner": "Youki Studios",
       "authors": ["Youki Studios", "AI-assisted drafting under owner direction"],
-      "implementation_origin": "Newly authored repository automation",
-      "requirements_sources": ["Harness Axis publication and provenance gates"],
+      "implementation_origin": "Newly authored repository automation and tests",
+      "requirements_sources": ["Harness Axis publication, provenance, and executable alpha gates"],
       "third_party_dependencies": ["GitHub Actions maintained by GitHub"],
       "imported_source_bytes": false,
       "imported_git_history": false,
       "source_exposure_notes": "No imported implementation used.",
       "license_authority": "Youki Studios",
-      "reviewer": "pending independent review"
+      "reviewer": "local suite; CI activation pending OAuth workflow scope"
     }
   ]
 }

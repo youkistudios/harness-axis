@@ -1,0 +1,21 @@
+{
+  "approval_required": true,
+  "baseline_snapshot_id": "389f5399a7f47bfb5769ab9acf955ae333a4a5d8c3f2253c8131ece11d3b01a6",
+  "change": {
+    "paths": [
+      ".claude/skills/example/SKILL.md"
+    ],
+    "summary": "Relocate the example skill"
+  },
+  "invariants": [
+    "target remains recoverable",
+    "authority and permissions do not weaken"
+  ],
+  "mutation_supported": false,
+  "required_tests": [
+    "identical review before and after",
+    "all direct callers resolve"
+  ],
+  "rollback": "Required before any future apply implementation",
+  "status": "PLAN_ONLY"
+}

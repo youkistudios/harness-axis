@@ -1,0 +1,22 @@
+{
+  "schema": "harness-axis-self-review-receipt-v1",
+  "date": "2026-07-23",
+  "target": "Harness Axis pre-fix working tree",
+  "mode": "STATIC_ONLY_NOT_PROTOCOL_COMPLIANT",
+  "status": "COMPLETE",
+  "target_mutated": false,
+  "verified_findings": [
+    {
+      "id": "DUPLICATE-WEBSITE-SOURCE",
+      "evidence": ["docs/index.html", "site/index.html", "docs/styles.css", "site/styles.css"],
+      "verification": "cmp confirmed both pairs were byte-identical"
+    },
+    {
+      "id": "DUPLICATE-WEBSITE-ASSETS",
+      "evidence": ["docs/assets/favicon.svg", "site/assets/favicon.svg"],
+      "verification": "cmp confirmed byte identity"
+    }
+  ],
+  "action": "Removed site/ after confirming GitHub Pages publishes docs/ on main. docs/ is now the sole website source.",
+  "limits": "This receipt records the bounded finding used as the first vertical-slice case. It is not a complete semantic audit."
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "evidence": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "id": "AUTHORITY-CANDIDATES",
+    "severity": "review",
+    "summary": "2 authority candidates require precedence review"
+  },
+  {
+    "evidence": [
+      "docs/source.md",
+      "generated/source-copy.md"
+    ],
+    "id": "DUPLICATE-BYTES",
+    "severity": "review",
+    "summary": "Byte-identical files may be generated copies or competing sources"
+  },
+  {
+    "evidence": [
+      "CLAUDE.md"
+    ],
+    "id": "MISSING-REFERENCE",
+    "severity": "warning",
+    "summary": "Static reference does not resolve: hooks/removed-hook.sh"
+  }
+]

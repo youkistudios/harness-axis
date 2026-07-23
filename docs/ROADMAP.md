@@ -1,74 +1,67 @@
 # Harness Axis Roadmap
 
-Harness Axis uses evidence gates rather than percentage-complete theater. A later phase cannot compensate for a failed earlier gate.
+Harness Axis uses evidence gates rather than percentage-complete theater.
 
-## Phase 0 — Ownership and specification
+## v0.1.0-alpha.1 — executable vertical slice
 
-**Status:** In progress
+**Implemented locally on `feature/live-skill-alpha`:**
 
-- [x] Ratify Harness Axis product family and boundaries.
-- [x] Ratify Score → Understand → Improve → Rescore workflow.
-- [x] Create newly authored public repository foundation.
-- [ ] Complete component ownership and source-exposure ledger.
-- [ ] Name independent security and release reviewers.
-- [ ] Freeze alpha schemas and behavioral fixtures.
+- [x] Three user-facing Agent Skills: Score, Atlas, Forge.
+- [x] Foundation, Trace, Wires, Score, Atlas, and Forge package modules.
+- [x] Dependency-free CLI and isolated installer.
+- [x] Read-only bounded review with output-outside-target enforcement.
+- [x] Coverage, topology, snapshot, observations, static wires, findings, and immutable run manifest.
+- [x] Static evidence-capped score with no maturity/ranking claim.
+- [x] Self-contained offline Atlas report.
+- [x] Baseline-bound Forge impact plan with mutation unavailable.
+- [x] Synthetic run and plan committed as visible examples.
+- [x] Unit, clean-install, target-immutability, verification, and deterministic archive tests.
+- [x] One canonical `docs/` website source; duplicate `site/` removed.
+- [x] Live Score, Atlas, and Forge Agent Skill journeys in Codex.
+- [ ] Live Agent Skill journeys in Claude Code (blocked by local authentication, not counted as passed).
+- [ ] Public prerelease and website witness.
 
-**Exit:** `GO` only when requirements and provenance boundaries are reviewable.
+**Alpha release gate:** clean clone → install → review fixture → Atlas → Forge plan → verify passes mechanically, with at least one witnessed client and every unwitnessed adapter labeled. Both clients remain required before the broader dual-client support claim graduates from alpha.
 
-## Phase 1 — Safe observation kernel
+## v0.1.x — precision and adversarial hardening
 
-- [ ] Installable package and deterministic CLI.
-- [ ] Read-only run controller and target-mutation canaries.
-- [ ] Output-boundary, path, symlink, redaction, and cancellation tests.
-- [ ] Truthful `COMPLETE`, `PARTIAL`, `FAILED`, and `CANCELLED` states.
+- [ ] Expand malformed, oversized, deep-tree, permission, symlink, report-injection, and cancellation fixtures.
+- [ ] Reduce static path-reference false positives with typed parsers.
+- [ ] Add explicit control-plane denominators and priority scanning.
+- [ ] Add schema validation without a runtime dependency.
+- [ ] Add matched before/after comparison.
+- [ ] Publish detector limitations and false-positive challenge fixtures.
 
-**Exit:** deliberate truncation can never appear complete.
+**Exit:** bounded hostile inputs cannot produce a false `COMPLETE`, leak a private path, or mutate a target.
 
-## Phase 2 — Foundation, Trace, and Wires
+## v0.2 — semantic evidence binding
 
-- [ ] Versioned Harness Foundation schemas and profiles.
-- [ ] Zone-aware topology and bounded adapters.
-- [ ] Canonical evidence graph and portable snapshot.
-- [ ] Authority, capability, vitality, dependency, and lineage models.
-- [ ] Matched drift and static change-impact analysis.
+- [ ] Add a bounded Agent Skill semantic-review contract over the frozen mechanical run.
+- [ ] Bind every score rationale to snapshot-relative evidence.
+- [ ] Preserve discovery/scoring independence and rubric hashes.
+- [ ] Add capability states separating declared, wired, populated, observed, successful, healthy, degraded, stale, and unknown.
+- [ ] Compare results against prior HELIX/AXON/PyFusion audits without publishing private evidence.
 
-**Exit:** evidence is deterministic, explainable, and explicit about unknowns.
+**Exit:** repeated reviewers can challenge each score claim from the same frozen sidecars.
 
-## Phase 3 — Harness Score and Harness Atlas
+## v0.3 — Forge rehearsal, still no live mutation
 
-- [ ] Independent Harness Score Standard and immutable evidence projection.
-- [ ] Confidence and coverage binding.
-- [ ] Accessible, offline Harness Atlas report.
-- [ ] Score-delta compatibility gates.
+- [ ] Typed dependency edges beyond textual references.
+- [ ] Direct/transitive impact with approved inbound roots.
+- [ ] Disposable-target rename/relocation rehearsal.
+- [ ] Invariants, deterministic acceptance tests, rollback completeness, and matched rescore.
+- [ ] Kill-point and partial-write tests in disposable fixtures.
 
-**Exit:** an unrelated user can score, understand, and verify a synthetic harness without builder help.
+**Exit:** a rehearsal can fail safely and prove rollback on a fixture. This does not authorize live apply.
 
-## Phase 4 — Proof and public engine alpha
+## Before stable or mutation support
 
-- [ ] Adversarial fixture families and mutation canaries.
-- [ ] 100k+ actual-runner scale proof on named hardware.
-- [ ] Clean package build, install, and artifact reproduction.
-- [ ] Independent security, provenance, and accessibility reviews.
-- [ ] Witnessed `v0.1.0-alpha` release.
+- independent security and accessibility review;
+- clean-machine reproduction outside the builder environment;
+- broader macOS/Linux compatibility receipts;
+- named scale claims on named hardware;
+- explicit separate decision for any live mutation command.
 
-**Exit:** public claims are narrower than demonstrated evidence.
+## Not planned for the current alpha
 
-## Phase 5 — Harness Forge
-
-- [ ] Change specification and blast-radius contract.
-- [ ] Disposable-target rehearsal.
-- [ ] Approval and rollback manifests.
-- [ ] Controlled mutation boundary.
-- [ ] Post-change Trace and matched Harness Score verification.
-
-**Exit:** Forge cannot apply a change without baseline, rehearsal, explicit approval, complete rollback, and verification.
-
-## Non-goals for the first engine alpha
-
-- automatic cleanup or deletion;
-- production runtime monitoring;
-- target code execution;
-- universal platform support;
-- leaderboard certification;
-- autonomous mutation;
-- claims of formal clean-room implementation without legal support.
+Automatic cleanup, target code execution, runtime monitoring, hosted accounts, leaderboards, universal platform support, or claims that static review proves operational health.

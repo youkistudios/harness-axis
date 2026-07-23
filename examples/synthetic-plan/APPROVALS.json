@@ -1,0 +1,10 @@
+{
+  "grants_mutation": false,
+  "items": [
+    {
+      "id": 1,
+      "path": ".claude/skills/example/SKILL.md",
+      "status": "PENDING"
+    }
+  ]
+}
