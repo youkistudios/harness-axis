@@ -15,7 +15,7 @@ e5bb81924c67db5b0e11bb635432583604dfdf6520d948396c3bc3e663f2f33c  ./CITATION.cff
 c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c  ./LICENSE
 c30f1ae73242b3935310d93cc4f5a19d59effa3201fd784c2ce0dd0ff24ded38  ./NOTICE
 26053f32e3d55f2e175122bee865bf2073220a3dfc32da3d505a5b744c422a38  ./PROVENANCE.md
-46dccca57aa9cf7566bd4353ccfb5ad183040dc35cb37b66d37d6187fe3b3c67  ./README.md
+bbbdf067e150cd99ff48f4c0337c52cdefb63292844e954ca7b4f79f2e46791a  ./README.md
 6e64049e771811de0109693a9c37b6de469f80c22635aad3425d8ac9487084f3  ./SECURITY.md
 ef2a956b1b132d7487c27615039d61a3986acb2ae38ea83ace981735ea42971d  ./SUPPORT.md
 65da648879b2525de75e1e9e915e2250ad0f016d2a5fbe8e148f6c376dbe65e7  ./THREAT-MODEL.md
@@ -62,7 +62,7 @@ fe5508c7dd6d1d7d2b3389ed4b2e8ade0123aa3b3b798886495f5073c9098ce5  ./pyproject.to
 2060dda2495df0547d6d8aea69d3e4529ae0c6c173c1a031bdca8bc83cd64fe3  ./schemas/run.schema.json
 f508c88fb1e5688762b927ff5e396e63f77471c4cf2bc5f560e133d194c043d6  ./scripts/build_dist.py
 5f4aa9ff22c20d0f3e9551e07f0be6b2a14b63028227684e3a22dda1419ba20a  ./scripts/generate_manifest.py
-fc145ce86eafe8bbfc2bbcc88b229094d1510a92138db10de9a30646c8a450fb  ./scripts/validate_repo.py
+c5687b9bf18fb5d3b08d866f03bd638eb0896bfc2697af7ee83e75138ccb635c  ./scripts/validate_repo.py
 41759f04367409829dd4dea0c5976e1c199fc3b3d7c5ff5838a09d447c2ecd30  ./skills/harness-atlas/SKILL.md
 7d4332a0567e586270bf4e86798debe9cbede3b6f8feffe14a5409d345e9f5bb  ./skills/harness-forge/SKILL.md
 e91f38161733f61bfaf3ddf34452dfa8f46f490d50dfa8ab74e2030e255a073f  ./skills/harness-score/SKILL.md

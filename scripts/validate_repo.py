@@ -79,7 +79,9 @@ if site_index.exists():
             fail(f"broken site reference: {target}")
 
 readme = (ROOT / "README.md").read_text(errors="replace") if (ROOT / "README.md").exists() else ""
-for required_phrase in ("Harness Score", "Harness Atlas", "Harness Forge", "Harness Foundation", "Harness Trace", "Harness Wires", "executable alpha"):
+# Keep the public README focused on the three user-facing skills. Internal engine
+# module names are documented in architecture material and need not burden the entry page.
+for required_phrase in ("Harness Score", "Harness Atlas", "Harness Forge", "executable alpha"):
     if required_phrase not in readme:
         fail(f"README missing status/product phrase: {required_phrase}")
 

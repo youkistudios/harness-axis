@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>The knowledge-system engineering suite.</strong><br>
-  Score the harness you have. Understand what the evidence says. Improve it safely. Prove what changed.
+  <strong>Review the files and settings that control an AI coding setup.</strong><br>
+  See what exists, how the parts connect, what the available evidence supports, and what to change next.
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
 </p>
 
 > [!IMPORTANT]
-> Harness Axis is now an **executable read-only alpha**. It can review a local target, emit coverage/topology/observations/static wires, calculate an evidence-capped static baseline, render an offline Atlas, verify the run, and create a Forge plan that cannot mutate. Static evidence does not prove runtime activation or production readiness.
+> Harness Axis is an **executable, read-only alpha**. It scans a local target, records what it could inspect, maps static file relationships, calculates a score limited by that evidence, and produces an offline report. It can also write a change plan, but it cannot apply the plan. Static files do not prove that a capability ran successfully.
 
-## ⚡ The problem
+## What problem it solves
 
-Modern AI and knowledge systems rarely live in one configuration file. Their behavior emerges from instructions, agents, tools, hooks, permissions, memory stores, generated projections, runtime state, and years of accumulated change.
+An AI coding setup rarely lives in one file. Its behavior may depend on instructions, skills, tools, hooks, permissions, saved memory, generated indexes, and old paths that other files still reference.
 
 A polished folder can still hide:
 
@@ -37,85 +37,65 @@ A polished folder can still hide:
 - dependencies that make a “simple cleanup” dangerous;
 - confident scores built on incomplete evidence.
 
-**File presence is not architecture. Documentation is not mechanism. Activity is not health.**
+A directory listing cannot tell you which file has authority, whether a declared capability is active, or what will break when a path moves.
 
-## ✦ The solution
+## What Harness Axis produces
 
-Harness Axis provides one evidence-backed lifecycle:
-
-```text
-Harness Score → Harness Atlas → Harness Forge → Harness Score
-      baseline       understand       improve          verify
-```
-
-Three installable Agent Skills expose the visible journey:
-
-- `harness-score` — review, baseline, report, and verify;
-- `harness-atlas` — render or explain a frozen run;
-- `harness-forge` — baseline-bound impact planning with mutation disabled.
-
-The skills share one dependency-free Python engine. The visible journey is powered by three internal modules:
+The workflow uses three tools, then returns to the first one for verification:
 
 ```text
-Harness Foundation → Harness Trace → Harness Wires
-      standards          evidence        connections
+Harness Score → Harness Atlas → Harness Forge
+      review          understand       plan
+          ▲                                │
+          └──────── verify after change ───┘
 ```
 
-Score comes first for the user. Internally, no score is calculated until Foundation, Trace, and Wires produce an admissible evidence package.
+Three installable Agent Skills provide that workflow:
 
-## 🧭 The six layers
+- `harness-score` scans a target, records coverage, and calculates the initial score;
+- `harness-atlas` opens or explains the saved report without scanning again;
+- `harness-forge` turns a verified report into a change plan without editing the target.
 
-| Layer | What it does | Why it matters |
-|---|---|---|
-| **📊 Harness Score** | Establishes the baseline, evaluates frozen evidence, exposes confidence, and verifies improvement. | You need an honest starting point before changing anything. |
-| **🗺️ Harness Atlas** | Turns architecture, evidence, vitality, risk, and drift into navigable human views. | A score without explanation is a verdict, not understanding. |
-| **🔥 Harness Forge** | Rehearses governed changes with approvals, rollback, and post-change verification. | Diagnosis only creates value when improvement can happen safely. |
-| **🧱 Harness Foundation** | Defines schemas, standards, invariants, authority, and compatibility contracts. | Every assessment needs a stable and versioned frame of reference. |
-| **🔎 Harness Trace** | Discovers artifacts, binds evidence, models vitality, compares history, and reports blind spots. | Claims should never outrun what the system actually observed. |
-| **⚡ Harness Wires** | Resolves dependencies, lineage, data flow, coupling, and propagation paths. | The risk of change lives in connections, not isolated files. |
+The skills share one dependency-free Python engine. Internally, the engine loads the scoring rules, records observations and blind spots, and maps static references before calculating a score.
 
-## 💎 The value
+## Who it is for
 
-### For maintainers
-Find authority conflicts, stale capabilities, hidden coupling, and risky migrations before they become incidents.
+- **Maintainers** can find conflicting instructions, stale paths, and dependencies before reorganizing a setup.
+- **Architects** can compare the documented design with the files and relationships the scan actually found.
+- **Reviewers** can inspect the scoring rules, coverage, limitations, and source observations behind a result.
 
-### For architects
-Compare declared design with implemented mechanism, operational vitality, and admissible evidence.
+Harness Axis is most useful when a setup has grown across several tools or clients and a seemingly small cleanup may have hidden callers.
 
-### For assurance teams
-Receive reproducible scores with visible coverage, limitations, rubric versions, and immutable evidence references.
-
-### For organizations
-Turn harness improvement into a measurable loop rather than periodic cleanup or intuition-led rewrites.
-
-## 🔁 The operating doctrine
+## Rules that constrain a review
 
 1. **Score the existing harness first.** Freeze scope and establish a baseline before mutation.
 2. **Show the evidence.** Every material claim must resolve to observations and coverage limits.
 3. **Separate dimensions.** Architecture, mechanism, vitality, and evidence strength are not interchangeable.
 4. **Treat unknown as valid.** Missing evidence produces uncertainty—not invented confidence.
 5. **Map blast radius.** Static references do not prove activation, but ignored dependencies still create risk.
-6. **Forge behind gates.** Rehearsal, approval, rollback, and verification precede mutation.
+6. **Keep planning separate from mutation.** The alpha can produce a baseline-bound plan; it cannot apply that plan.
 7. **Rescore the result.** Improvement is only claimed when matched evidence supports it.
 
-## 🚀 Quick start
+## Quick start
 
-Requirements: Python 3.10+ on macOS or Linux.
+Requirements: Git and Python 3.10+ on macOS or Linux.
 
 ```bash
 git clone https://github.com/youkistudios/harness-axis
 cd harness-axis
 ./install.sh
 
-harness review fixtures/synthetic-small --output /tmp/harness-axis-run
-harness verify /tmp/harness-axis-run
-open /tmp/harness-axis-run/HARNESS-AXIS.html
+"$HOME/.local/bin/harness" review fixtures/synthetic-small \
+  --output /tmp/harness-axis-run
+"$HOME/.local/bin/harness" verify /tmp/harness-axis-run
 ```
+
+The default installer writes the CLI to `~/.local/bin/harness` and the skills to `~/.claude/skills/` and `~/.agents/skills/`. Open `/tmp/harness-axis-run/HARNESS-AXIS.html` in a browser to inspect the report. Set `HARNESS_AXIS_PREFIX` or the documented client-root variables before installation to use different destinations.
 
 Forge remains plan-only:
 
 ```bash
-harness forge-plan /tmp/harness-axis-run \
+"$HOME/.local/bin/harness" forge-plan /tmp/harness-axis-run \
   --target fixtures/synthetic-small \
   --change fixtures/synthetic-small/change.json \
   --output /tmp/harness-axis-plan
@@ -123,7 +103,7 @@ harness forge-plan /tmp/harness-axis-run \
 
 See the committed [synthetic run](examples/synthetic-run/HARNESS-AXIS.html) and [plan sidecars](examples/synthetic-plan/).
 
-## 🧪 Current status
+## Current status
 
 | Area | Status |
 |---|---|
@@ -134,23 +114,23 @@ See the committed [synthetic run](examples/synthetic-run/HARNESS-AXIS.html) and 
 | Offline Harness Atlas | ✅ Alpha |
 | Harness Forge plan-only boundary | ✅ Alpha; mutation unavailable |
 | Synthetic end-to-end example | ✅ Verified |
-| Claude Code + Codex live skill journeys | ✅ All three skills witnessed in both clients |
+| Claude Code + Codex skill invocations | ✅ All three skills invoked against the committed synthetic fixture in both clients |
 | GitHub Actions | ✅ Full live-skill suite active |
-| Runtime activation evidence | ⏳ Not claimed |
+| Runtime behavior of scanned third-party capabilities | ⏳ Not established by static review |
 | Broad production readiness | ⏳ Not claimed |
 
 See the [live skill implementation plan](docs/LIVE-SKILL-IMPLEMENTATION-PLAN.md) and [roadmap](docs/ROADMAP.md).
 
-## 🛡️ Trust before theater
+## Limits
 
-Harness Axis will not claim complete detection, runtime enforcement, safe automatic cleanup, or universal platform support without evidence. A bounded partial result is useful; a false complete result is a trust failure.
+Harness Axis does not claim complete detection, runtime enforcement, safe automatic cleanup, or support for every agent platform. A partial scan can still be useful when the report states what it could and could not inspect.
 
 Read [THREAT-MODEL.md](THREAT-MODEL.md), [PROVENANCE.md](PROVENANCE.md), and [SECURITY.md](SECURITY.md).
 
-## 🤝 Contributing
+## Contributing
 
 The most valuable early contributions are adversarial fixtures, detector false-positive reports, schema review, accessibility feedback, and clean-install witnesses. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## 📜 License
+## License
 
 Newly authored software and documentation in this repository are licensed under [Apache License 2.0](LICENSE), unless a file states otherwise. The repository contains no imported scanner code or Git history.
